@@ -23,3 +23,4 @@ Action | User has direct control over when to display a quiz, can modify the mes
 * [[Customization]]
 * [[Troubleshooting]]
 * [[Development]]
+* [[Contributing]]
