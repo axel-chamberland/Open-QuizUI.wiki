@@ -18,9 +18,7 @@ Open-QuizUI is installed through Open WebUI's Tools and Functions pages.
 2. Open **Admin Panel → Functions** in Open WebUI.
 3. Create a new function and paste the Open-QuizUI code.
 4. Save the function and enable it. To enable it globally, select **`...` → `Global`**.
-5. Some features may require you to enable iframe Sandobx Allow Same Origin: **Settings → Interface → iframe Sandbox Allow Same Origin**
-
-## 
+5. Some features may require you to enable iframe Sandobx Allow Same Origin: **Settings → Interface → iframe Sandbox Allow Same 
 
 ## Configuration
 
