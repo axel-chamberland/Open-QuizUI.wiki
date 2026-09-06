@@ -53,7 +53,7 @@ For example:
 The main variables are:
 
 * `--bg` — background colour
-* `--btn` — button and control background
+* `--btn` — button background
 * `--text` — text colour
 * `--border` — border colour
 * `--success` — correct-answer colour
