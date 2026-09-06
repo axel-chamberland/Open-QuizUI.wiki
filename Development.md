@@ -69,7 +69,7 @@ Run tests before submitting changes to make sure the affected functionality stil
 
 ## Contributing
 
-Bug fixes, tests, improvements, and new features are welcome.
+Bug fixes, tests, improvements, documentation and new features are welcome.
 
 For larger changes, consider opening an issue first to discuss the proposed change.
 
