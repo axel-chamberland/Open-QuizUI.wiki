@@ -65,13 +65,21 @@ pytest
 
 The pytest configuration in `pyproject.toml` automatically uses the `tests/` directory and discovers files matching `test_*.py`.
 
-Run tests before submitting changes to make sure the affected functionality still works.
+Run the test suite before submitting changes to make sure the affected functionality still works.
 
 ## Contributing
 
-Bug fixes, tests, improvements, documentation and new features are welcome.
+Bug fixes, tests, improvements, documentation, and new features are welcome.
 
 For larger changes, consider opening an issue first to discuss the proposed change.
+
+### Code Contributions
+
+1. Fork the repository.
+2. Create a branch for your changes.
+3. Make and test your changes locally.
+4. Push the branch to your fork.
+5. Open a pull request against the main repository.
 
 When submitting a pull request:
 
@@ -79,3 +87,13 @@ When submitting a pull request:
 * Explain any relevant implementation decisions.
 * Add or update tests when appropriate.
 * Run the test suite before submitting the pull request.
+
+### Wiki Contributions
+
+For small documentation changes, open an issue describing the suggested change. This allows the change to be reviewed before it is added to the wiki.
+
+For larger documentation changes, you can clone the wiki repository, make your changes, and provide a link to your changes in an issue:
+
+```bash
+git clone https://github.com/axel-chamberland/Open-QuizUI.wiki.git
+```
